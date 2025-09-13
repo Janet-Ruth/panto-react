@@ -69,7 +69,7 @@ nav ul li a {
     height: 180vh;
     width: 100%;
     /* margin-top: -10em; */
-    background: url('images/main imge.png') no-repeat center top;
+    background: url("/images/main-imge.png") no-repeat center top;
     background-size: contain;
     /* display: flex; */
     /* justify-content: center; */
