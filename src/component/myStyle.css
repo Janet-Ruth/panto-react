@@ -1698,7 +1698,7 @@ text-transform: capitalize;
         }
 
          .hero {
-          background: url('images/main imge.png') no-repeat center top;
+          background: url("/images/main-imge.png") no-repeat center top;
           height: 110vh;
           width: 100%;
           background-size: cover;
@@ -2985,7 +2985,7 @@ border-radius: 50%;
     height: 170vh;
     width: 100%;
     /* margin-top: -10em; */
-    background: url('images/main imge.png') no-repeat center top;
+    background: url("/images/main-imge.png") no-repeat center top;
     background-size: contain;
     /* display: flex; */
     /* justify-content: center; */
